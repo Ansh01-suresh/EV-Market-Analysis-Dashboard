@@ -1,0 +1,138 @@
+{
+    "Market_Risks": [
+      {
+        "Risk": "Demand Volatility",
+        "Probability": 0.3,
+        "Impact": 0.7,
+        "Risk_Score": 0.21,
+        "Mitigation": "Diversified product portfolio",
+        "Cost_Million_INR": 200
+      },
+      {
+        "Risk": "Competition Intensification",
+        "Probability": 0.8,
+        "Impact": 0.6,
+        "Risk_Score": 0.48,
+        "Mitigation": "Strong differentiation strategy",
+        "Cost_Million_INR": 500
+      },
+      {
+        "Risk": "Price Wars",
+        "Probability": 0.4,
+        "Impact": 0.8,
+        "Risk_Score": 0.32,
+        "Mitigation": "Cost leadership and efficiency",
+        "Cost_Million_INR": 300
+      },
+      {
+        "Risk": "Market Saturation",
+        "Probability": 0.2,
+        "Impact": 0.9,
+        "Risk_Score": 0.18,
+        "Mitigation": "Geographic expansion",
+        "Cost_Million_INR": 800
+      }
+    ],
+    "Technology_Risks": [
+      {
+        "Risk": "Battery Technology Disruption",
+        "Probability": 0.7,
+        "Impact": 0.8,
+        "Risk_Score": 0.56,
+        "Mitigation": "R&D investment and partnerships",
+        "Cost_Million_INR": 1000
+      },
+      {
+        "Risk": "Charging Infrastructure Lag",
+        "Probability": 0.5,
+        "Impact": 0.6,
+        "Risk_Score": 0.3,
+        "Mitigation": "Infrastructure partnerships",
+        "Cost_Million_INR": 400
+      },
+      {
+        "Risk": "Technology Obsolescence",
+        "Probability": 0.3,
+        "Impact": 0.9,
+        "Risk_Score": 0.27,
+        "Mitigation": "Continuous innovation",
+        "Cost_Million_INR": 600
+      },
+      {
+        "Risk": "Cybersecurity Threats",
+        "Probability": 0.4,
+        "Impact": 0.5,
+        "Risk_Score": 0.2,
+        "Mitigation": "Security protocols",
+        "Cost_Million_INR": 150
+      }
+    ],
+    "Regulatory_Risks": [
+      {
+        "Risk": "Subsidy Reduction",
+        "Probability": 0.6,
+        "Impact": 0.7,
+        "Risk_Score": 0.42,
+        "Mitigation": "Cost reduction initiatives",
+        "Cost_Million_INR": 400
+      },
+      {
+        "Risk": "Policy Changes",
+        "Probability": 0.4,
+        "Impact": 0.6,
+        "Risk_Score": 0.24,
+        "Mitigation": "Government relations",
+        "Cost_Million_INR": 100
+      },
+      {
+        "Risk": "Safety Regulations",
+        "Probability": 0.3,
+        "Impact": 0.5,
+        "Risk_Score": 0.15,
+        "Mitigation": "Proactive compliance",
+        "Cost_Million_INR": 200
+      },
+      {
+        "Risk": "Import Duty Changes",
+        "Probability": 0.5,
+        "Impact": 0.4,
+        "Risk_Score": 0.2,
+        "Mitigation": "Local sourcing strategy",
+        "Cost_Million_INR": 250
+      }
+    ],
+    "Operational_Risks": [
+      {
+        "Risk": "Supply Chain Disruption",
+        "Probability": 0.4,
+        "Impact": 0.8,
+        "Risk_Score": 0.32,
+        "Mitigation": "Supplier diversification",
+        "Cost_Million_INR": 300
+      },
+      {
+        "Risk": "Quality Issues",
+        "Probability": 0.3,
+        "Impact": 0.7,
+        "Risk_Score": 0.21,
+        "Mitigation": "Quality management systems",
+        "Cost_Million_INR": 250
+      },
+      {
+        "Risk": "Talent Shortage",
+        "Probability": 0.6,
+        "Impact": 0.5,
+        "Risk_Score": 0.3,
+        "Mitigation": "Talent development programs",
+        "Cost_Million_INR": 150
+      },
+      {
+        "Risk": "Manufacturing Delays",
+        "Probability": 0.4,
+        "Impact": 0.6,
+        "Risk_Score": 0.24,
+        "Mitigation": "Project management excellence",
+        "Cost_Million_INR": 200
+      }
+    ]
+  }

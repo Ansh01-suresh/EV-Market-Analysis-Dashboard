@@ -1,0 +1,130 @@
+{
+    "Premium_Differentiation": {
+      "Description": "Enter with premium, technology-focused products targeting affluent urban customers",
+      "Target_Segments": [
+        "Urban Premium",
+        "Commercial B2B"
+      ],
+      "Investment_Required_Million_INR": 12000,
+      "Time_to_Market_Months": 18,
+      "Break_Even_Timeline_Months": 36,
+      "Expected_Market_Share_5yr": 0.08,
+      "Revenue_Projection_5yr_Million_INR": 15000,
+      "Success_Probability": 0.6,
+      "Key_Success_Factors": [
+        "Technology leadership in battery and connectivity",
+        "Premium brand positioning and marketing",
+        "Superior customer experience and service",
+        "Strategic partnerships with luxury brands"
+      ],
+      "Major_Risks": [
+        "High competition from established premium players",
+        "Market acceptance of premium pricing",
+        "Technology disruption risk",
+        "Economic downturn impact on luxury spending"
+      ],
+      "Financial_Projections": {
+        "Year_1_Revenue": 500,
+        "Year_3_Revenue": 4000,
+        "Year_5_Revenue": 15000,
+        "Peak_EBITDA_Margin": 0.18,
+        "ROI_5yr": 0.25
+      }
+    },
+    "Mass_Market_Entry": {
+      "Description": "Focus on affordable, reliable products for mainstream market penetration",
+      "Target_Segments": [
+        "Urban Mass Market",
+        "Rural Emerging"
+      ],
+      "Investment_Required_Million_INR": 8000,
+      "Time_to_Market_Months": 12,
+      "Break_Even_Timeline_Months": 24,
+      "Expected_Market_Share_5yr": 0.12,
+      "Revenue_Projection_5yr_Million_INR": 18000,
+      "Success_Probability": 0.7,
+      "Key_Success_Factors": [
+        "Cost-effective manufacturing and supply chain",
+        "Extensive distribution network",
+        "Competitive pricing strategy",
+        "Strong after-sales service network"
+      ],
+      "Major_Risks": [
+        "Intense price competition",
+        "Margin pressure from cost competition",
+        "Quality perception challenges",
+        "Distribution network establishment costs"
+      ],
+      "Financial_Projections": {
+        "Year_1_Revenue": 800,
+        "Year_3_Revenue": 6000,
+        "Year_5_Revenue": 18000,
+        "Peak_EBITDA_Margin": 0.12,
+        "ROI_5yr": 0.35
+      }
+    },
+    "B2B_Commercial_Focus": {
+      "Description": "Specialize in commercial and fleet solutions with focus on TCO optimization",
+      "Target_Segments": [
+        "Commercial B2B",
+        "Delivery & Logistics"
+      ],
+      "Investment_Required_Million_INR": 6000,
+      "Time_to_Market_Months": 9,
+      "Break_Even_Timeline_Months": 18,
+      "Expected_Market_Share_5yr": 0.15,
+      "Revenue_Projection_5yr_Million_INR": 12000,
+      "Success_Probability": 0.8,
+      "Key_Success_Factors": [
+        "Fleet management and telematics solutions",
+        "Superior total cost of ownership",
+        "Strong B2B sales and service capabilities",
+        "Financing and leasing partnerships"
+      ],
+      "Major_Risks": [
+        "Limited addressable market size",
+        "Customer concentration risk",
+        "Technology requirements complexity",
+        "Long sales cycles"
+      ],
+      "Financial_Projections": {
+        "Year_1_Revenue": 600,
+        "Year_3_Revenue": 4500,
+        "Year_5_Revenue": 12000,
+        "Peak_EBITDA_Margin": 0.22,
+        "ROI_5yr": 0.45
+      }
+    },
+    "Partnership_JV_Strategy": {
+      "Description": "Enter through strategic partnerships or joint ventures with established players",
+      "Target_Segments": [
+        "Urban Mass Market",
+        "Urban Premium"
+      ],
+      "Investment_Required_Million_INR": 4000,
+      "Time_to_Market_Months": 6,
+      "Break_Even_Timeline_Months": 15,
+      "Expected_Market_Share_5yr": 0.06,
+      "Revenue_Projection_5yr_Million_INR": 9000,
+      "Success_Probability": 0.75,
+      "Key_Success_Factors": [
+        "Strategic partner selection and alignment",
+        "Effective synergy realization",
+        "Rapid market access through partner network",
+        "Shared technology and manufacturing capabilities"
+      ],
+      "Major_Risks": [
+        "Partner dependency and control issues",
+        "Conflicting strategic objectives",
+        "Integration challenges",
+        "Limited differentiation opportunities"
+      ],
+      "Financial_Projections": {
+        "Year_1_Revenue": 400,
+        "Year_3_Revenue": 3000,
+        "Year_5_Revenue": 9000,
+        "Peak_EBITDA_Margin": 0.15,
+        "ROI_5yr": 0.3
+      }
+    }
+  }

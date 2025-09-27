@@ -1,0 +1,7 @@
+Company,Battery_Technology,Motor_Type,Connectivity_Features,Charging_Options,Smart_Features_Score,Build_Quality_Score,After_Sales_Score
+Ola Electric,Li-ion NMC,BLDC Hub,"4G, GPS, OTA",Fast/Slow,9,7,6
+TVS Motor,Li-ion LFP,BLDC Hub,"Bluetooth, GPS",Slow only,6,8,9
+Bajaj Auto,Li-ion NMC,BLDC Hub,"Bluetooth, GPS",Fast/Slow,6,8,7
+Hero Electric,Lead Acid/Li-ion,BLDC Hub,Basic,Slow only,3,5,5
+Ather Energy,Li-ion NMC,PMSM,"4G, GPS, OTA, IoT",Fast/Slow,10,9,7
+Ampere Vehicles,Li-ion LFP,BLDC Hub,Bluetooth,Slow only,4,6,6

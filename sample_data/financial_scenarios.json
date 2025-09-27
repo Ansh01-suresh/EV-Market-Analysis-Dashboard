@@ -1,0 +1,35 @@
+{
+    "Conservative": {
+      "market_growth_rate": 0.25,
+      "market_share_target": 0.05,
+      "avg_selling_price": 120000,
+      "unit_cost": 85000,
+      "fixed_costs_annual": 800,
+      "capex_requirement": 6000,
+      "working_capital_percent": 0.15,
+      "tax_rate": 0.25,
+      "discount_rate": 0.12
+    },
+    "Base_Case": {
+      "market_growth_rate": 0.35,
+      "market_share_target": 0.08,
+      "avg_selling_price": 130000,
+      "unit_cost": 88000,
+      "fixed_costs_annual": 950,
+      "capex_requirement": 8000,
+      "working_capital_percent": 0.18,
+      "tax_rate": 0.25,
+      "discount_rate": 0.12
+    },
+    "Optimistic": {
+      "market_growth_rate": 0.45,
+      "market_share_target": 0.12,
+      "avg_selling_price": 140000,
+      "unit_cost": 90000,
+      "fixed_costs_annual": 1100,
+      "capex_requirement": 10000,
+      "working_capital_percent": 0.2,
+      "tax_rate": 0.25,
+      "discount_rate": 0.12
+    }
+  }
